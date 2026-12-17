@@ -20,7 +20,7 @@
 
 ### Sobre Mim
 
-Olá! Sou **Matheus Pinheiro**, desenvolvedor **Full-Stack**, graduando em **Ciência da Computação (UNINASSAU)** e bacharel em **Engenharia de Pesca (UFRA)**.
+Olá! Sou **Matheus Pinheiro**, desenvolvedor **Full-Stack** e **Bacharel em Ciência da Computação (UNINASSAU)**, focado em engenharia de software, aplicações web/mobile, robótica e sistemas embarcados.
 
 - Construo aplicações web e mobile escaláveis com **TypeScript, React, Next.js, Node.js, NestJS, Prisma ORM e PostgreSQL**
 - Atuo como **Líder de Projeto no Laboratório de Robótica (2026)**, integrando **C/C++, Arduino, ESP32, KiCad e Fusion 360**
